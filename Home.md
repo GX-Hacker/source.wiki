@@ -1,2 +1,2 @@
 # Hello! Quick redirection
-The wiki is available in the [home](https://github.com/gx-hacker/home/wiki) repository!
+The link to the wiki is available in the [Home](https://github.com/gx-hacker/home/wiki) repository!
